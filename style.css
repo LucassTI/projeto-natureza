@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(assets/green-natural-background-with-wooden-surface-free-image.webp);
+    background-color: chartreuse;
+    background-size: cover;
+    /* background-position: center; */
+    background-attachment: fixed;
+
+}
+h1 {
+color: aliceblue;
+}
+p {
+color: aliceblue;
+}
+
+button {
+background: center;
+background-color: aquamarine;
+background-position: center;
+text-align: center;
+
+
+}
